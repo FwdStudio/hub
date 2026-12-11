@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fwd Studio</title>
+<title>Fwd Studio — Strumenti e libri per allenatori di calcio giovanile</title>
+<meta name="description" content="Strumenti pronti per allenatori di calcio giovanile e dilettantistico: Mister Board e Coach Draw a 9,90€ una tantum, pack di sedute pronte, libri di tattica e programmazione stagionale. Creati da chi allena.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://fwdstudio.github.io/hub/">
+<meta property="og:title" content="Fwd Studio — Strumenti e libri per allenatori di calcio giovanile">
+<meta property="og:description" content="Mister Board e Coach Draw a 9,90€, pack di sedute pronte e 50 libri per allenare meglio, senza perdere ore a preparare.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fwdstudio.github.io/hub/">
 
 <script type="application/ld+json">
 {
@@ -51,6 +58,13 @@
     }
   ]
 }
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Product","name":"Mister Board","description":"Gestisci rosa, calendario e presenze, disegna schemi tattici e invia convocazioni WhatsApp.","offers":{"@type":"Offer","price":"9.90","priceCurrency":"EUR","availability":"https://schema.org/InStock"}},
+{"@type":"Product","name":"Coach Draw","description":"Editor tattico per allenatori: disegna esercizi su un campo verticale ed esportali in PDF.","offers":{"@type":"Offer","price":"9.90","priceCurrency":"EUR","availability":"https://schema.org/InStock"}},
+{"@type":"Product","name":"Pack Sedute Pronte U14-Juniores","description":"12 sedute pronte in PDF per allenatori di calcio giovanile.","offers":{"@type":"Offer","price":"9.99","priceCurrency":"EUR","availability":"https://schema.org/PreOrder"}}
+]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -250,6 +264,23 @@
     color: #fff;
   }
 
+  .preview-banner{background:#0D3B63;color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px}
+  .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+  .btn{display:inline-block;background:#1C6FAE;color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:10px;text-decoration:none}
+  .btn.ghost{background:#fff;color:#1C6FAE;border:2px solid #1C6FAE}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:20px;padding:7px 12px;font-size:12px;font-weight:700;color:var(--ink)}
+  .featured{display:grid;gap:14px;margin:0 0 22px}
+  .feat{background:#0D3B63;color:#fff;border-radius:16px;padding:22px}
+  .feat h2{font-family:'Poppins',sans-serif;margin:0 0 8px;font-size:20px}
+  .feat p{margin:0 0 14px;color:#D6E6F2;line-height:1.55;font-size:14px}
+  .feat .price{font-family:'Poppins',sans-serif;font-size:26px;font-weight:800}
+  .feat .price small{font-size:13px;font-weight:600;color:#BFD9EC}
+  .feat .btn{background:#fff;color:#0D3B63}
+  .feat .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+  .seo{padding:8px 0 40px;color:var(--ink-soft);line-height:1.65;font-size:14px}
+  .seo h2{color:var(--ink);font-family:'Poppins',sans-serif;font-size:19px;margin:26px 0 8px}
+  .seo h3{color:var(--ink);font-family:'Poppins',sans-serif;font-size:15px;margin:18px 0 6px}
   footer {
     position: relative;
     z-index: 1;
@@ -267,6 +298,7 @@
 </style>
 </head>
 <body>
+<div class="preview-banner">Anteprima — questa versione non è ancora il sito live</div>
 <div class="wrap">
 
   <svg class="tri-mark" viewBox="0 0 100 100">
@@ -275,22 +307,65 @@
 
   <header>
     <div class="logo-row">
-      <img src="logo.jpeg" alt="Fwd Studio">
+      <img src="https://fwdstudio.github.io/hub/logo.jpeg" alt="Fwd Studio">
     </div>
     <div style="display:flex; gap:8px; align-items:center;">
-      <a class="catalog-tag" href="chi-siamo/" style="text-decoration:none;">Chi siamo</a>
-      <a class="catalog-tag" href="blog/" style="text-decoration:none;">Blog</a>
+      <a class="catalog-tag" href="https://fwdstudio.github.io/hub/chi-siamo/" style="text-decoration:none;">Chi siamo</a>
+      <a class="catalog-tag" href="https://fwdstudio.github.io/hub/blog/" style="text-decoration:none;">Blog</a>
       <div class="catalog-tag">Catalogo</div>
     </div>
   </header>
   
   <section class="hero">
-    <p class="hero-eyebrow">Fwd Studio</p>
-    <h1>Tutto Fwd Studio <span>in un colpo d'occhio</span></h1>
-    <p class="hero-sub">Il nostro catalogo completo, raggruppato per categoria. Scegli quello che ti serve qui sotto.</p>
+    <p class="hero-eyebrow">Fwd Studio — con Fordy, il gatto allenatore</p>
+    <h1>Allenare bene, <span>senza perdere ore a preparare</span></h1>
+    <p class="hero-sub">Strumenti pronti, libri e pack di sedute per allenatori di calcio giovanile e dilettantistico. Paghi una volta sola, li usi per tutta la stagione.</p>
+    <div class="cta-row">
+      <a class="btn" href="#in-evidenza">Scopri gli strumenti — 9,90€</a>
+      <a class="btn ghost" href="#catalogo">Vedi tutto il catalogo</a>
+    </div>
+    <div class="chips">
+      <span class="chip">50 libri pubblicati</span>
+      <span class="chip">20 anni in campo</span>
+      <span class="chip">Pagamento unico, niente abbonamento</span>
+      <span class="chip">Prova gratis prima di comprare</span>
+    </div>
   </section>
 
-  <div class="groups" id="groups"></div>
+  <div class="featured" id="in-evidenza">
+    <div class="feat">
+      <h2>⚽ Mister Board — il tuo spogliatoio in tasca</h2>
+      <p>Rosa, calendario, presenze, schemi tattici e convocazioni WhatsApp. Tutto dal telefono, in una sola app.</p>
+      <p><span class="price">9,90€ <small>una tantum</small></span></p>
+      <div class="cta-row">
+        <a class="btn" href="https://fwdstudio.github.io/mister-board/">Prova la demo gratis</a>
+        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/205386ee-adc9-4058-a5c8-bbcc9a13a353">Compra ora</a>
+      </div>
+    </div>
+    <div class="feat">
+      <h2>⚽ Coach Draw — disegna l'esercizio in 2 minuti</h2>
+      <p>Campo verticale, coni, porte, manichini e numeri. Salvi gli esercizi nella libreria ed esporti tutto in PDF.</p>
+      <p><span class="price">9,90€ <small>una tantum</small></span></p>
+      <div class="cta-row">
+        <a class="btn" href="https://fwdstudio.github.io/creator_esercizi/">Prova la demo gratis</a>
+        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/c386e0ff-cff0-4cbe-8835-a00324a787a1">Compra ora</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="groups" id="catalogo"></div><div id="groups"></div>
+
+
+  <section class="seo">
+    <h2>Strumenti per allenatori di calcio giovanile</h2>
+    <p>Se alleni Under 14, Allievi o Juniores e vuoi sedute pronte, un planner stagionale e una lavagna tattica sempre con te, sei nel posto giusto. Ogni prodotto Fwd Studio nasce in campo, da un allenatore che allena davvero.</p>
+    <h3>Cosa trovi qui</h3>
+    <p><strong>Sedute di allenamento calcio giovanile</strong> pronte da stampare, <strong>programmazione stagionale</strong> per categoria, <strong>lavagna tattica</strong> e gestione squadra, libri di tattica, psicologia sportiva e metodo dei grandi allenatori.</p>
+    <h3>Domande frequenti</h3>
+    <p><strong>Devo pagare un abbonamento?</strong> No. Mister Board e Coach Draw costano 9,90€ una volta sola.<br>
+    <strong>Posso provare prima di comprare?</strong> Sì, entrambi hanno una demo gratuita.<br>
+    <strong>Il pack sedute quando esce?</strong> È in arrivo: 12 sedute pronte in PDF per U14–Juniores a 9,99€.</p>
+  </section>
 
   <footer>
     <span>Fwd Studio</span>
@@ -316,6 +391,13 @@
      link:        usato solo se status è "live"
      ============================================================ */
   const products = [
+    {
+      category: "📦 Pack Digitali",
+      status: "soon",
+      title: "Pack Sedute Pronte U14–Juniores — 12 sedute in PDF",
+      description: "In arrivo: 12 sedute pronte da stampare, una per settimana, per allenare possesso, pressing e finalizzazione. Prezzo lancio 9,99€.",
+      link: ""
+    },
     {
       category: "⚽ Coach Draw",
       status: "live",
