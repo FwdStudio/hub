@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fwdstudio.github.io/hub/sitemap.xml
