@@ -266,7 +266,7 @@
   }
 
   .preview-banner{background:#0D3B63;color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px}
-  .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+  .cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}.podcast-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.badge{display:inline-block;background:#1C6FAE;color:#fff;font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
   .btn{display:inline-block;background:#1C6FAE;color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:10px;text-decoration:none}
   .btn.ghost{background:#fff;color:#1C6FAE;border:2px solid #1C6FAE}
   .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
@@ -319,10 +319,10 @@
   <section  class="preview-banner">
     <h3>🎙️  Fwd  Studio  racconta  —  Dispensa  gratuita</h3>
     <p>Ascolta  la  puntata  su  Cruijff  e  scarica  gratis  la  dispensa  con  i  concetti  chiave  e  gli  esercizi</p>
-    <div  class="cta-row"><a  class="btn"  href="https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf" target=_blank rel=noopener>Scarica  gratis  la  dispensa  (PDF)</a> <a class="btn" href="https://open.spotify.com/show/7bqfJpxKOex0NfzMahf4qq" target=_blank rel=noopener>Ascolta su Spotify</a></div>
+    <div class="cta-row"><a class="btn" href="#podcast">Vai alla sezione podcast</a></div>
   </section>
 
-  <div class="groups" id="catalogo"></div><div id="groups"></div>
+  <div class="groups" id="catalogo"></div><div id="podcast"></div><div id="groups"></div>
   <section class="hero">
     <p class="hero-eyebrow">Fwd Studio — con Fordy, il gatto allenatore</p>
     <h2>Allenare bene, <span>senza perdere ore a preparare</span></h2>
@@ -400,17 +400,10 @@
       category: "🎙️ Fwd Studio racconta",
       status: "live",
       title: "Cruijff, l'inizio dell'era Guardiola",
-      description: "La puntata del podcast dedicata a Johan Cruijff: le idee che hanno cambiato il calcio e aperto la strada a Guardiola. Scarica gratis la dispensa della puntata in PDF.",
-      link: "https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf"
+      description: "La puntata del podcast dedicata a Johan Cruijff: le idee che hanno cambiato il calcio e aperto la strada a Guardiola. Ascolta la puntata su Spotify e scarica gratis la dispensa della puntata in PDF, con i concetti chiave e gli esercizi.",
+      link: "https://open.spotify.com/episode/3LKiKYxaRIVFla9Fr2tpb7", secondLink: "https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf"
     },
-    {
-        category: "\u{1F399}\uFE0F Fwd Studio racconta",
-        status: "live",
-        title: "Ascolta la puntata: Cruijff, l'inizio dell'era Guardiola",
-        description: "Ascolta la puntata del podcast dedicata a Johan Cruijff su Spotify.",
-        link: "https://open.spotify.com/episode/3LKiKYxaRIVFla9Fr2tpb7"
-    },
-    {
+  {
       category: "📚 Sezione Libri",
       status: "live",
       title: "Il modulo: analisi tattica e applicazione pratica nel calcio di provincia",
@@ -497,16 +490,16 @@ link: "https://amzn.eu/d/0ggquLxz"
 
     items.forEach(p => {
       const isLive = p.status === 'live';
-      const row = document.createElement(isLive ? 'a' : 'div');
+      const row = document.createElement(isLive && !p.secondLink ? 'a' : 'div');
       row.className = 'link-row';
-      if (isLive) row.href = p.link;
+      if (isLive && !p.secondLink) row.href = p.link;
 
       if (isLive) row.target = '_blank';
       if (isLive) row.rel = 'noopener';
           row.innerHTML = `
           <div class="link-text">
           <p class="link-title">${p.title}</p>
-          ${p.description ? `<p class="link-desc">${p.description}</p>` : ''}
+          ${p.description ? `<p class="link-desc">${p.description}</p>` : ''}${p.secondLink ? `<p class="podcast-actions"><span class="badge">&#127993;&#65039; Podcast + Dispensa gratuita</span><a class="btn" href="${p.secondLink}" target="_blank" rel="noopener">Scarica la dispensa gratuita (PDF)</a><a class="btn" href="${p.link}" target="_blank" rel="noopener">Ascolta su Spotify</a></p>` : ''}
         </div>
         <span class="link-status ${p.status}">${isLive ? 'Disponibile' : 'Prossimamente'}</span>
       `;
