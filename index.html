@@ -401,10 +401,10 @@
       status: "live",
       title: "Cruijff, l'inizio dell'era Guardiola",
       description: "La puntata del podcast dedicata a Johan Cruijff: le idee che hanno cambiato il calcio e aperto la strada a Guardiola. Ascolta la puntata su Spotify e scarica gratis la dispensa della puntata in PDF, con i concetti chiave e gli esercizi.",
-      link: "https://open.spotify.com/episode/3LKiKYxaRIVFla9Fr2tpb7", secondLink: "https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf"
+      link: "https://open.spotify.com/episode/3LKiKYxaRIVFla9Fr2tpb7", secondLink: "https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf", pageLink: "podcast-cruijff.html"
     },
   {
-      category: "📚 Sezione Libri",
+      category: "🎙️ Fwd Studio racconta", status: "soon", title: "Guardiola, l'allievo che ha cambiato il calcio", description: "In uscita lunedì 21 dicembre alle 18:00. Pep Guardiola e il gioco di posizione: i principi invisibili, le cinque corsie, le tre superiorità, la costruzione dal basso e il pressing con i trigger.", pageLink: "podcast-guardiola.html" }, { category: "📚 Sezione Libri",
       status: "live",
       title: "Il modulo: analisi tattica e applicazione pratica nel calcio di provincia",
       description: "La collana per allenatori dilettantistici e giovanili: teoria essenziale e esercitazioni pronte all'uso su moduli di gioco e temi tattici trasversali.",
@@ -499,7 +499,7 @@ link: "https://amzn.eu/d/0ggquLxz"
           row.innerHTML = `
           <div class="link-text">
           <p class="link-title">${p.title}</p>
-          ${p.description ? `<p class="link-desc">${p.description}</p>` : ''}${p.secondLink ? `<p class="podcast-actions"><span class="badge">&#127993;&#65039; Podcast + Dispensa gratuita</span><a class="btn" href="${p.secondLink}" target="_blank" rel="noopener">Scarica la dispensa gratuita (PDF)</a><a class="btn" href="${p.link}" target="_blank" rel="noopener">Ascolta su Spotify</a></p>` : ''}
+          ${p.description ? `<p class="link-desc">${p.description}</p>` : ''}${p.secondLink ? `<p class="podcast-actions"><span class="badge">&#127993;&#65039; Podcast + Dispensa gratuita</span><a class="btn" href="${p.secondLink}" target="_blank" rel="noopener">Scarica la dispensa gratuita (PDF)</a><a class="btn" href="${p.link}" target="_blank" rel="noopener">Ascolta su Spotify</a>${p.pageLink ? `<a class="btn ghost" href="${p.pageLink}">Pagina della puntata</a>` : ''}</p>` : ''}${!p.secondLink && p.pageLink ? `<p class="podcast-actions"><a class="btn ghost" href="${p.pageLink}">Pagina della puntata</a></p>` : ''}
         </div>
         <span class="link-status ${p.status}">${isLive ? 'Disponibile' : 'Prossimamente'}</span>
       `;
