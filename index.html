@@ -319,11 +319,13 @@
   <section  class="preview-banner">
     <h3>🎙️  Fwd  Studio  racconta  —  Dispensa  gratuita</h3>
     <p>Ascolta  la  puntata  su  Cruijff  e  scarica  gratis  la  dispensa  con  i  concetti  chiave  e  gli  esercizi</p>
-    <div  class="cta-row"><a  class="btn"  href="https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf">Scarica  gratis  la  dispensa  (PDF)</a> <a class="btn" href="https://open.spotify.com/show/7bqfJpxKOex0NfzMahf4qq">Ascolta su Spotify</a>a></div>
+    <div  class="cta-row"><a  class="btn"  href="https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf" target=_blank rel=noopener>Scarica  gratis  la  dispensa  (PDF)</a> <a class="btn" href="https://open.spotify.com/show/7bqfJpxKOex0NfzMahf4qq"> target=_blank rel=noopenerAscolta su Spotify</a>a></div>
   </section>
+
+  <div class="groups" id="catalogo"></div><div id="groups"></div>
   <section class="hero">
     <p class="hero-eyebrow">Fwd Studio — con Fordy, il gatto allenatore</p>
-    <h1>Allenare bene, <span>senza perdere ore a preparare</span></h1>
+    <h2>Allenare bene, <span>senza perdere ore a preparare</span></h2>
     <p class="hero-sub">Strumenti pronti, libri e pack di sedute per allenatori di calcio giovanile e dilettantistico. Paghi una volta sola, li usi per tutta la stagione.</p>
     <div class="cta-row">
       <a class="btn" href="#in-evidenza">Scopri gli strumenti — 9,90€</a>
@@ -337,14 +339,15 @@
     </div>
   </section>
 
+    <h2>Strumenti per allenatori</h2>
   <div class="featured" id="in-evidenza">
     <div class="feat">
       <h2>⚽ Mister Board — il tuo spogliatoio in tasca</h2>
       <p>Rosa, calendario, presenze, schemi tattici e convocazioni WhatsApp. Tutto dal telefono, in una sola app.</p>
       <p><span class="price">9,90€ <small>una tantum</small></span></p>
       <div class="cta-row">
-        <a class="btn" href="https://fwdstudio.github.io/mister-board/">Prova la demo gratis</a>
-        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/205386ee-adc9-4058-a5c8-bbcc9a13a353">Compra ora</a>
+        <a class="btn" href="https://fwdstudio.github.io/mister-board/" target=_blank rel=noopener>Prova la demo gratis</a>
+        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/205386ee-adc9-4058-a5c8-bbcc9a13a353" target=_blank rel=noopener>Compra ora</a>
       </div>
     </div>
     <div class="feat">
@@ -352,13 +355,11 @@
       <p>Campo verticale, coni, porte, manichini e numeri. Salvi gli esercizi nella libreria ed esporti tutto in PDF.</p>
       <p><span class="price">9,90€ <small>una tantum</small></span></p>
       <div class="cta-row">
-        <a class="btn" href="https://fwdstudio.github.io/creator_esercizi/">Prova la demo gratis</a>
-        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/c386e0ff-cff0-4cbe-8835-a00324a787a1">Compra ora</a>
+        <a class="btn" href="https://fwdstudio.github.io/creator_esercizi/" target=_blank rel=noopener>Prova la demo gratis</a>
+        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/c386e0ff-cff0-4cbe-8835-a00324a787a1" target=_blank rel=noopener>Compra ora</a>
       </div>
     </div>
   </div>
-
-  <div class="groups" id="catalogo"></div><div id="groups"></div>
 
 
   <section class="seo">
@@ -500,8 +501,10 @@ link: "https://amzn.eu/d/0ggquLxz"
       row.className = 'link-row';
       if (isLive) row.href = p.link;
 
-      row.innerHTML = `
-        <div class="link-text">
+      if (isLive) row.target = '_blank';
+      if (isLive) row.rel = 'noopener';
+          row.innerHTML = `
+          <div class="link-text">
           <p class="link-title">${p.title}</p>
           ${p.description ? `<p class="link-desc">${p.description}</p>` : ''}
         </div>
