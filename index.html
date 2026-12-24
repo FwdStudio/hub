@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fwd Studio — Strumenti e libri per allenatori di calcio giovanile</title>
-<meta name="description" content="Strumenti pronti per allenatori di calcio giovanile e dilettantistico: Mister Board e Coach Draw a 9,90€ una tantum, pack di sedute pronte, libri di tattica e programmazione stagionale. Creati da chi allena.">
+<title>Fwd Studio — Libri e podcast per allenatori di calcio giovanile</title>
+<meta name="description" content="Libri e podcast per allenatori di calcio giovanile e dilettantistico: Fwd Studio racconta ogni lunedì su Spotify, con la dispensa gratuita, e 50 libri di tattica e programmazione stagionale. Creati da chi allena.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://fwdstudio.github.io/hub/">
-<meta property="og:title" content="Fwd Studio — Strumenti e libri per allenatori di calcio giovanile">
-<meta property="og:description" content="Mister Board e Coach Draw a 9,90€, pack di sedute pronte e 50 libri per allenare meglio, senza perdere ore a preparare.">
+<meta property="og:title" content="Fwd Studio — Libri e podcast per allenatori di calcio giovanile">
+<meta property="og:description" content="Fwd Studio racconta ogni lunedì su Spotify, con dispensa gratuita, e 50 libri per allenare meglio, senza perdere ore a preparare.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fwdstudio.github.io/hub/">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -60,12 +60,6 @@
     }
   ]
 }
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Product","name":"Mister Board","description":"Gestisci rosa, calendario e presenze, disegna schemi tattici e invia convocazioni WhatsApp.","brand":{"@type":"Brand","name":"Fwd Studio"},"offers":{"@type":"Offer","price":"9.90","priceCurrency":"EUR","availability":"https://schema.org/InStock","shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IT"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"IT","returnPolicyCategory":"https://schema.org/MerchantReturnUnlimitedWindow","returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","description":"Rimborso completo se la chiave di licenza non è stata attivata."}},
-{"@type":"Product","name":"Coach Draw","description":"Editor tattico per allenatori: disegna esercizi su un campo verticale ed esportali in PDF.","brand":{"@type":"Brand","name":"Fwd Studio"},"offers":{"@type":"Offer","price":"9.90","priceCurrency":"EUR","availability":"https://schema.org/InStock","shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IT"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"IT","returnPolicyCategory":"https://schema.org/MerchantReturnUnlimitedWindow","returnFees":"https://schema.org/FreeReturn","refundType":"https://schema.org/FullRefund","description":"Rimborso completo se la chiave di licenza non è stata attivata."}}
-]}
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -209,6 +203,20 @@
     color: var(--ink-soft);
   }
 
+  .podcast-intro {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .podcast-intro-text {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+
+  .podcast-intro-text strong { color: var(--ink); }
+
   .link-row {
     display: flex;
     align-items: center;
@@ -326,50 +334,28 @@
   <section class="hero">
     <p class="hero-eyebrow">Fwd Studio — con Fordy, il gatto allenatore</p>
     <h2>Allenare bene, <span>senza perdere ore a preparare</span></h2>
-    <p class="hero-sub">Strumenti pronti, libri e pack di sedute per allenatori di calcio giovanile e dilettantistico. Paghi una volta sola, li usi per tutta la stagione.</p>
+    <p class="hero-sub">Libri e podcast per allenatori di calcio giovanile e dilettantistico. Ogni lunedì una nuova puntata di Fwd Studio racconta su Spotify, con la dispensa gratuita.</p>
     <div class="cta-row">
-      <a class="btn" href="#in-evidenza">Scopri gli strumenti — 9,90€</a>
+      <a class="btn" href="https://open.spotify.com/show/7bqfJpxKOex0NfzMahf4qq" target="_blank" rel="noopener">Ascolta il podcast</a>
       <a class="btn ghost" href="#catalogo">Vedi tutto il catalogo</a>
     </div>
     <div class="chips">
       <span class="chip">50 libri pubblicati</span>
       <span class="chip">20 anni in campo</span>
-      <span class="chip">Pagamento unico, niente abbonamento</span>
-      <span class="chip">Prova gratis prima di comprare</span>
+      <span class="chip">Una puntata nuova ogni lunedì</span>
+      <span class="chip">Dispensa gratuita con ogni puntata</span>
     </div>
   </section>
 
-    <h2>Strumenti per allenatori</h2>
-  <div class="featured" id="in-evidenza">
-    <div class="feat">
-      <h2>⚽ Mister Board — il tuo spogliatoio in tasca</h2>
-      <p>Rosa, calendario, presenze, schemi tattici e convocazioni WhatsApp. Tutto dal telefono, in una sola app.</p>
-      <p><span class="price">9,90€ <small>una tantum</small></span></p>
-      <div class="cta-row">
-        <a class="btn" href="https://fwdstudio.github.io/mister-board/" target=_blank rel=noopener>Prova la demo gratis</a>
-        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/205386ee-adc9-4058-a5c8-bbcc9a13a353" target=_blank rel=noopener>Compra ora</a>
-      </div>
-    </div>
-    <div class="feat">
-      <h2>⚽ Coach Draw — disegna l'esercizio in 2 minuti</h2>
-      <p>Campo verticale, coni, porte, manichini e numeri. Salvi gli esercizi nella libreria ed esporti tutto in PDF.</p>
-      <p><span class="price">9,90€ <small>una tantum</small></span></p>
-      <div class="cta-row">
-        <a class="btn" href="https://fwdstudio.github.io/creator_esercizi/" target=_blank rel=noopener>Prova la demo gratis</a>
-        <a class="btn ghost" href="https://fwdstudio2025.lemonsqueezy.com/checkout/buy/c386e0ff-cff0-4cbe-8835-a00324a787a1" target=_blank rel=noopener>Compra ora</a>
-      </div>
-    </div>
-  </div>
-
 
   <section class="seo">
-    <h2>Strumenti per allenatori di calcio giovanile</h2>
-    <p>Se alleni Under 14, Allievi o Juniores e vuoi sedute pronte, un planner stagionale e una lavagna tattica sempre con te, sei nel posto giusto. Ogni prodotto Fwd Studio nasce in campo, da un allenatore che allena davvero.</p>
+    <h2>Libri e podcast per allenatori di calcio giovanile</h2>
+    <p>Se alleni Under 14, Allievi o Juniores e vuoi idee vere da portare in campo, sei nel posto giusto. Ogni libro e ogni puntata di Fwd Studio nasce in campo, da un allenatore che allena davvero.</p>
     <h3>Cosa trovi qui</h3>
-    <p><strong>Sedute di allenamento calcio giovanile</strong> pronte da stampare, <strong>programmazione stagionale</strong> per categoria, <strong>lavagna tattica</strong> e gestione squadra, libri di tattica, psicologia sportiva e metodo dei grandi allenatori.</p>
+    <p><strong>Libri di tattica e metodologia</strong> per il calcio giovanile, <strong>il podcast Fwd Studio racconta</strong> con una puntata nuova ogni lunedì e la dispensa gratuita, <strong>programmazione stagionale</strong> e sedute pronte per categoria.</p>
     <h3>Domande frequenti</h3>
-    <p><strong>Devo pagare un abbonamento?</strong> No. Mister Board e Coach Draw costano 9,90€ una volta sola.<br>
-    <strong>Posso provare prima di comprare?</strong> Sì, entrambi hanno una demo gratuita.<br>
+    <p><strong>Quando esce una nuova puntata del podcast?</strong> Ogni lunedì alle 18:00 su Spotify.<br>
+    <strong>La dispensa è davvero gratis?</strong> Sì, ogni puntata ha la sua dispensa gratuita in PDF, con i concetti chiave e gli esercizi.<br>
     </p></section>
 
   <footer>
@@ -404,7 +390,14 @@
       link: "https://open.spotify.com/episode/3LKiKYxaRIVFla9Fr2tpb7", secondLink: "https://fwdstudio.github.io/hub/dispensa-cruijff-podcast.pdf", pageLink: "podcast-cruijff.html"
     },
   {
-      category: "🎙️ Fwd Studio racconta", status: "soon", title: "Guardiola, l'allievo che ha cambiato il calcio", description: "In uscita lunedì 21 dicembre alle 18:00. Pep Guardiola e il gioco di posizione: i principi invisibili, le cinque corsie, le tre superiorità, la costruzione dal basso e il pressing con i trigger.", pageLink: "podcast-guardiola.html" }, { category: "📚 Sezione Libri",
+      category: "🎙️ Fwd Studio racconta",
+      status: "live",
+      title: "Guardiola, l'allievo che ha cambiato il calcio",
+      description: "Pep Guardiola e il gioco di posizione: i principi invisibili, le cinque corsie, le tre superiorità, la costruzione dal basso e il pressing con i trigger. Ascolta la puntata su Spotify e scarica gratis la dispensa della puntata in PDF, con i concetti chiave e gli esercizi.",
+      link: "https://open.spotify.com/episode/6kKNqwVjeVY91JqUsVjqLk", secondLink: "https://fwdstudio.github.io/hub/dispensa-guardiola-podcast.pdf", pageLink: "podcast-guardiola.html"
+    },
+  {
+      category: "🎙️ Fwd Studio racconta", status: "soon", title: "Sacchi, la squadra corta che ha cambiato il calcio", description: "In uscita lunedì 28 dicembre alle 18:00. Arrigo Sacchi e la squadra corta: pressing, fuorigioco e sedute intere senza pallone. La dispensa gratuita arriva con la puntata." }, { category: "📚 Sezione Libri",
       status: "live",
       title: "Il modulo: analisi tattica e applicazione pratica nel calcio di provincia",
       description: "La collana per allenatori dilettantistici e giovanili: teoria essenziale e esercitazioni pronte all'uso su moduli di gioco e temi tattici trasversali.",
@@ -487,6 +480,16 @@ link: "https://amzn.eu/d/0ggquLxz"
       <span class="group-count">${items.length}</span>
     `;
     groupCard.appendChild(head);
+
+    if (categoryName.indexOf('Fwd Studio racconta') !== -1) {
+      const intro = document.createElement('div');
+      intro.className = 'podcast-intro';
+      intro.innerHTML = `
+        <p class="podcast-intro-text"><strong>I nostri libri? Ora anche da ascoltare.</strong> Ogni lunedì alle 18:00 una nuova puntata di Fwd Studio racconta su Spotify: un grande allenatore, le sue idee, cinque esercizi veri dal libro e una seduta pronta. Ogni puntata ha la sua dispensa gratuita in PDF.</p>
+        <p class="podcast-actions"><a class="btn" href="https://open.spotify.com/show/7bqfJpxKOex0NfzMahf4qq" target="_blank" rel="noopener">Ascolta su Spotify</a></p>
+      `;
+      groupCard.appendChild(intro);
+    }
 
     items.forEach(p => {
       const isLive = p.status === 'live';
